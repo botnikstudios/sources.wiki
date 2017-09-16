@@ -6,7 +6,7 @@ The home page is for instructions and tutorials on properly using the sources.
 
 ## how to use the predictive text interface
 
-**current version:** http://apps.botnik.org/writer/
+**[current version here](http://apps.botnik.org/writer/)** 
 
 ### controls
 
@@ -29,7 +29,7 @@ OPTION + ENTER             randomize word console
 
 1. save a .txt file to your computer
 
-2. click the button in the top left
+2. click the button in the top left of [the tool](http://apps.botnik.org/writer/)
 
 3. use the selector to choose the file.
 
