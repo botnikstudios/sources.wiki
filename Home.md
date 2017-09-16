@@ -2,7 +2,7 @@ Welcome to the Botnik sources wiki!
 
 The pages at the right are daily collections of generative corpora for the Botnik community.
 
-The home page is for instructions and tutorials on properly using the sources.
+The home page is for instructions and tutorials.
 
 ## how to use the predictive text interface
 
