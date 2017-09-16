@@ -33,6 +33,8 @@ OPTION + ENTER             randomize word console
 
 3. use the selector to choose the file.
 
+4. after you create a source, you can copy and paste the url from the browser bar to share the trained tool with your friends
+
 ### combining sources
 
 Paste one or more ids into the writer url like this:
