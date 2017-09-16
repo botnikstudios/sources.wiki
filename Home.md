@@ -6,7 +6,7 @@ The home page is for instructions and tutorials on properly using the sources.
 
 ## how to use the predictive text interface
 
-**[current version here](http://apps.botnik.org/writer/)** 
+**current version here**: http://apps.botnik.org/writer/
 
 ### controls
 
