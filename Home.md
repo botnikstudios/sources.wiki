@@ -11,14 +11,14 @@ The home page is for instructions and tutorials on properly using the sources.
 ### controls
 
 ```
-            word entry
+            word entry controls
 
 TAB                        enter currently highlighted word
 number keys                enter word indicated in red in top right of each key
 point and click            enter word you are pointing at and clicking on
 letter keys                enter any text
 
-            other
+            other controls
 
 arrow keys	           navigate highlighter
 DELETE			   delete word
